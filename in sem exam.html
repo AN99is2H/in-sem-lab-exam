@@ -1,0 +1,19 @@
+import React from 'react';
+
+function Welcome(props) {
+  return <h1>Welcome, {props.name}!</h1>;
+}
+
+function App() {
+  const students = ['Deepak', 'Sophia', 'Carlos', 'Aisha'];
+
+  return (
+    <div>
+      {students.map((student) => (
+        <Welcome key={student} name={student} />
+      ))}
+    </div>
+  );
+}
+
+export default App;
